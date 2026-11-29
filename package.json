@@ -18,7 +18,7 @@
     "x:probe": "node --import tsx scripts/probe-x.ts"
   },
   "dependencies": {
-    "@sentry/nextjs": "^11.16.0",
+    "@sentry/nextjs": "^11.19.0",
     "drizzle-orm": "^0.45.4",
     "next": "16.4.6",
     "postgres": "^4.1.1",
